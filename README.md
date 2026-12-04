@@ -34,7 +34,6 @@ tool-competitor/
 │   ├── index.js           # Servidor e inicialização do banco
 │   ├── routes/            # tools, categories, reviews, clicks
 │   └── seed.js            # Dados iniciais
-├── shared/                # Schemas compartilhados
 ├── Dockerfile             # Containerização
 ├── docker-compose.yml     # Orquestração
 ├── .env.example           # Variáveis de ambiente
@@ -58,17 +57,20 @@ tool-competitor/
 # 1. Navegar para o projeto
 cd tool-competitor
 
-# 2. Instalar dependências (root + workspaces)
+# 2. Instalar dependências
 npm install
 
-# 3. Popular o banco de dados (executar no diretório server)
-cd server
-node seed.js
-cd ..
+# 3. Popular o banco de dados
+cd server && node seed.js && cd ..
 
-# 4. Executar em desenvolvimento (frontend + backend simultâneos)
+# 4. Executar em desenvolvimento
 npm run dev
 ```
+
+### URLs
+- Frontend: http://localhost:5173
+- Backend API: http://localhost:3001
+- Health check: http://localhost:3001/api/health
 
 ## 💰 Monetização
 
