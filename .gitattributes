@@ -1,0 +1,4 @@
+*.sql linguist-generated
+*.sqlite linguist-generated
+node_modules/ linguist-vendored
+dist/ linguist-generated
