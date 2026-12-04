@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toolhunt.com/sitemap.xml
+
+Disallow: /api/
+Disallow: /submit
+Disallow: /anuncie
